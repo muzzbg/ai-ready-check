@@ -2,6 +2,8 @@
 
 **The free AI visibility checker that agencies can put on their own website.**
 
+**[Try the live demo](https://orientdigitalsolutions.com/ai-ready-check/)**
+
 Visitors enter a web address and see how well ChatGPT, Claude and Perplexity can read that page: a score out of 100 and the five fixes that matter most. They can ask for the full report by email, and you get the lead.
 
 ![The checker page](docs/checker.png)
@@ -37,6 +39,8 @@ It needs PHP 8.0 or newer with the curl, dom and mbstring extensions, which most
 Two things are shown with no points. Blocking AI **training** crawlers is a fair choice, and the benefit of llms.txt is not proven.
 
 ## What the score does not tell you
+
+It is made for **business websites**. News sites, blogs and reference sites score lower because they have no business address, phone number or reviews.
 
 The score shows whether AI tools can **read and understand** one page. It does not show whether they recommend the business. The points are our own judgement of what matters, not an official standard.
 
